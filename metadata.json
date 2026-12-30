@@ -1,0 +1,6 @@
+{
+  "name": "SVS Interiors Quotation System",
+  "description": "Professional Quotation Management System for SVS Interiors",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
